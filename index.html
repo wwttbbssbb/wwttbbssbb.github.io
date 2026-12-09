@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>주인 | Portfolio</title>
+  <meta name="description" content="데이터 사이언스 전공, 그로스·퍼포먼스 마케팅을 지향하는 주인의 포트폴리오" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <header class="nav">
+    <a href="#home" class="logo">JUIN<span>.</span></a>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#works">Works</a>
+      <a href="#certs">Certificates</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" aria-label="테마 변경">◐</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <p class="eyebrow">Data Science × Growth Marketing</p>
+      <h1>데이터로 <span class="grad">성장을 설계하는</span><br />주인입니다.</h1>
+      <p class="typing">저는 <b id="typed"></b><i class="cursor"></i></p>
+      <div class="cta">
+        <a href="#works" class="btn primary">작품 보기</a>
+        <a href="#contact" class="btn">연락하기</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section reveal">
+      <h2>About</h2>
+      <div class="about-grid">
+        <p>
+          데이터 사이언스를 전공하는 3학년입니다. 코드를 쓰는 것 자체보다,
+          데이터로 사용자의 행동을 이해하고 그걸 마케팅 성과로 연결하는 일에 관심이 있습니다.
+          엔터테인먼트 분야의 그로스·퍼포먼스 마케팅을 목표로 준비하고 있습니다.
+        </p>
+        <ul class="stats">
+          <li><b data-count="3">0</b><span>학년 (데이터사이언스)</span></li>
+          <li><b data-count="3">0</b><span>보유 자격증</span></li>
+          <li><b data-count="1">0</b><span>학회 발표</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORKS -->
+    <section id="works" class="section reveal">
+      <h2>Works</h2>
+      <p class="hint">카드를 클릭하면 상세 내용을 볼 수 있어요.</p>
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="workGrid"></div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section id="certs" class="section reveal">
+      <h2>Certificates</h2>
+      <div class="certs" id="certGrid"></div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <p>함께 일하고 싶으시다면 편하게 연락 주세요.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:your@email.com">your@email.com</a>
+        <a class="btn" href="https://github.com/YOUR_ID" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 주인. Built with HTML · CSS · JS.</footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <button class="close" id="closeModal" aria-label="닫기">✕</button>
+      <p class="tag" id="mTag"></p>
+      <h3 id="mTitle"></h3>
+      <p class="period" id="mPeriod"></p>
+      <p id="mSummary"></p>
+      <h4>맡은 역할</h4>
+      <ul id="mRole"></ul>
+      <h4>주요 내용</h4>
+      <ul id="mPoints"></ul>
+      <div class="chips" id="mStack"></div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
